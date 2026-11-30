@@ -1,0 +1,8 @@
+.env
+*.db
+token.json
+client_secrets.json
+data/
+logs/
+__pycache__/
+app/
